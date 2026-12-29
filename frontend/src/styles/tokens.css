@@ -1,0 +1,149 @@
+:root,
+[data-theme='light'] {
+  /* MARKETMIND AI — Professional White + Soft Lavender + Violet SaaS Light Theme */
+  --mm-bg: #f7f4ff; /* Soft lavender workspace */
+  --mm-navy: #17133a; /* Dark navy accent */
+  --mm-surface: #ffffff; /* Pure white cards & panels */
+  --mm-surface-elevated: #f1ecfe; /* Soft lavender tint */
+  --mm-deep-blue: #e9e3fa; /* Light lavender border */
+
+  /* Clean White SaaS Sidebar Tokens */
+  --mm-sidebar-bg: #ffffff;
+  --mm-sidebar-surface: #f7f4ff;
+  --mm-sidebar-hover: #f3efff;
+  --mm-sidebar-active: #ede6ff;
+  --mm-sidebar-border: #e9e3fa;
+  --mm-sidebar-text: #17133a;
+  --mm-sidebar-secondary: #4c4670;
+  --mm-sidebar-muted: #7b759e;
+
+  /* Core Violet / Purple Palette */
+  --mm-aubergine: #17133a;
+  --mm-cobalt: #6d28d9; /* Primary Violet */
+  --mm-cobalt-hover: #5b21b6;
+  --mm-lilac: #8b5cf6; /* Secondary Purple */
+  --mm-lime: #6d28d9;
+  --mm-lime-ink: #ffffff;
+  --mm-mist: #c4b5fd;
+  --mm-sage: #10b981;
+  --mm-terracotta: #8b5cf6;
+
+  /* Semantic Aliases mapped across all pages */
+  --mm-teal: #06b6d4;
+  --mm-teal-hover: #0891b2;
+  --mm-teal-soft: rgba(6, 182, 212, 0.12);
+  --mm-emerald: #10b981;
+  --mm-sage-soft: rgba(16, 185, 129, 0.12);
+  --mm-violet: #6d28d9;
+  --mm-violet-hover: #5b21b6;
+  --mm-violet-soft: rgba(109, 40, 217, 0.1);
+  --mm-amber: #d97706;
+  --mm-amber-soft: rgba(217, 119, 6, 0.12);
+  --mm-rose: #dc2626;
+  --mm-rose-soft: rgba(220, 38, 38, 0.1);
+
+  /* Accessible Contrast Text Colors */
+  --mm-teal-text: #0e7490;
+  --mm-sage-text: #047857;
+  --mm-violet-text: #5b21b6;
+  --mm-amber-text: #b45309;
+  --mm-rose-text: #b91c1c;
+
+  /* Dark Navy Typography Hierarchy */
+  --mm-text-primary: #17133a;
+  --mm-text-secondary: #4c4670;
+  --mm-text-muted: #76709a;
+
+  /* Light Lavender Borders & Focus */
+  --mm-border-subtle: #e9e3fa;
+  --mm-border-strong: #d8cdf5;
+  --mm-focus-ring: #6d28d9;
+
+  /* Primary Button Ink */
+  --mm-primary-fg: #ffffff;
+
+  /* Chart Surfaces & Series (Violet, Blue, Cyan, Green) */
+  --mm-chart-grid: #ece7fb;
+  --mm-chart-axis: #5e5882;
+  --mm-tooltip-bg: #17133a;
+  --mm-tooltip-fg: #ffffff;
+
+  /* Typography Families */
+  --mm-font-display:
+    'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mm-font-sans:
+    'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mm-font-mono:
+    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Modern SaaS Rounded Radii */
+  --mm-radius-sm: 0.375rem;
+  --mm-radius-md: 0.625rem;
+  --mm-radius-lg: 0.875rem;
+  --mm-radius-xl: 1rem;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  /* Deep Navy + Violet Optional Dark Mode */
+  --mm-bg: #110e24;
+  --mm-navy: #17133a;
+  --mm-surface: #1b1635;
+  --mm-surface-elevated: #241e47;
+  --mm-deep-blue: #322a5e;
+
+  --mm-sidebar-bg: #14102b;
+  --mm-sidebar-surface: rgba(139, 92, 246, 0.12);
+  --mm-sidebar-hover: rgba(139, 92, 246, 0.14);
+  --mm-sidebar-active: rgba(109, 40, 217, 0.32);
+  --mm-sidebar-border: #2a2252;
+  --mm-sidebar-text: #f5f3ff;
+  --mm-sidebar-secondary: #c4b5fd;
+  --mm-sidebar-muted: #9188b8;
+
+  --mm-aubergine: #f5f3ff;
+  --mm-cobalt: #8b5cf6;
+  --mm-cobalt-hover: #a78bfa;
+  --mm-lilac: #a78bfa;
+  --mm-lime: #8b5cf6;
+  --mm-lime-ink: #ffffff;
+  --mm-mist: #a78bfa;
+  --mm-sage: #34d399;
+  --mm-terracotta: #8b5cf6;
+
+  --mm-teal: #22d3ee;
+  --mm-teal-hover: #67e8f9;
+  --mm-teal-soft: rgba(34, 211, 238, 0.16);
+  --mm-emerald: #34d399;
+  --mm-sage-soft: rgba(52, 211, 153, 0.16);
+  --mm-violet: #8b5cf6;
+  --mm-violet-hover: #a78bfa;
+  --mm-violet-soft: rgba(139, 92, 246, 0.2);
+  --mm-amber: #fbbf24;
+  --mm-amber-soft: rgba(251, 191, 36, 0.16);
+  --mm-rose: #f87171;
+  --mm-rose-soft: rgba(248, 113, 113, 0.16);
+
+  --mm-teal-text: #67e8f9;
+  --mm-sage-text: #6ee7b7;
+  --mm-violet-text: #ddd6fe;
+  --mm-amber-text: #fde68a;
+  --mm-rose-text: #fecaca;
+
+  --mm-text-primary: #f5f3ff;
+  --mm-text-secondary: #c4b5fd;
+  --mm-text-muted: #9188b8;
+
+  --mm-border-subtle: #2a2252;
+  --mm-border-strong: #3d3370;
+  --mm-focus-ring: #8b5cf6;
+
+  --mm-primary-fg: #ffffff;
+
+  --mm-chart-grid: #27204d;
+  --mm-chart-axis: #c4b5fd;
+  --mm-tooltip-bg: #110e24;
+  --mm-tooltip-fg: #f5f3ff;
+
+  color-scheme: dark;
+}
